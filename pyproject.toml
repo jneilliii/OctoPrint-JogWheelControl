@@ -1,0 +1,42 @@
+[build-system]
+requires = [
+    "setuptools>=68",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "Jog-Wheel-Control"
+version = "1.0.5"
+description = "Replaces the control tab axis buttons with a jog wheel interface."
+authors = [
+    { name = "jneilliii", email = "jneilliii+github@gmail.com" },
+]
+requires-python = ">=3,<4"
+dependencies = []
+dynamic = [
+    "license",
+]
+
+[project.entry-points."octoprint.plugin"]
+jogwheel = "octoprint_jogwheel"
+
+[project.urls]
+Homepage = "https://github.com/jneilliii/OctoPrint-JogWheelControl"
+
+[project.optional-dependencies]
+develop = [
+    "go-task-bin",
+]
+
+[project.readme]
+file = "README.md"
+content-type = "text/markdown"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = [
+    "octoprint_jogwheel",
+    "octoprint_jogwheel.*",
+]
